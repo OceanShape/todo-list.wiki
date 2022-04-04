@@ -38,13 +38,13 @@
         ├── BE
         │    ├── feature-
         │    └── feature-
-        └── IOS
+        └── iOS
              ├── feature-
              └── feature-
 ~~~
 
 - `team-10` : upstream에서 rebase 받기만 하는 브랜치 (금요일에만 사용)
 - `dev`: 클래스별 코드 합쳐서 에러 확인 후 main(team-10) 브랜치로 PR
-- `class(BE or IOS)`: dev로 보낼 때 리뷰 받기
+- `class(BE or iOS)`: dev로 보낼 때 리뷰 받기
 - `feature`: 기능 개발 후 클래스 브랜치로 pr 혹은 merge (팀원끼리 리뷰)
 
