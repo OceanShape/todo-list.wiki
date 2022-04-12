@@ -10,19 +10,20 @@
 |카드 이동|PATCH|​/api​/cards​/move​/{movingCardId}|
 |세션 & 카드 조회|GET|​/api​/cards​/section​/{sectionId}|
 
-<details>
-<summary> 모든 카드 조회 </summary></br>
-
-## Response Parameters(JSON)
+# Response Parameters(JSON)
 
 |Name|Type|Description|
 |:---:|---|---|
 |id|Long|unique identifier|
-|author|String|작성자|
+|author|String|제목|
 |sectionId|Integer|일의 상태값(`Todo`, `In progress`, `Done`)|
-|subject|String|제목|
-|contents|String|본문|
+|subject|String|/api/cards/{id}|
+|contents|String|/api/cards/{id}|
 |createdAt|DateTime|​생성시간|
+|updatedAt|DateTime|​수정시간|
+
+<details>
+<summary> 모든 카드 조회 </summary></br>
 
 ## 요청 데이터
 ~~~json
@@ -87,17 +88,6 @@
 <details>
 <summary> 카드 생성 </summary></br>
 
-## Response Parameters(JSON)
-
-|Name|Type|Description|
-|:---:|---|---|
-|id|Long|unique identifier|
-|author|String|제목|
-|sectionId|Integer|일의 상태값(`Todo`, `In progress`, `Done`)|
-|subject|String|/api/cards/{id}|
-|contents|String|/api/cards/{id}|
-|createdAt|DateTime|​생성시간|
-
 ## 요청 데이터
 ~~~json
 {
@@ -125,16 +115,6 @@
 <details>
 <summary> 카드 조회 </summary></br>
 
-## Response Parameters(JSON)
-
-|Name|Type|Description|
-|:---:|---|---|
-|id|Long|unique identifier|
-|author|String|작성자|
-|sectionId|Integer|일의 상태값(`Todo`, `In progress`, `Done`)|
-|subject|String|제목|
-|contents|String|본문|
-|createdAt|DateTime|​생성시간|
 
 ## 요청 데이터
 ~~~json
@@ -177,16 +157,6 @@ true
 <details>
 <summary> 카드 수정(**수정필요**) </summary></br>
 
-## Response Parameters(JSON)
-
-|Name|Type|Description|
-|:---:|---|---|
-|id|Long|unique identifier|
-|author|String|작성자|
-|sectionId|Integer|일의 상태값(`Todo`, `In progress`, `Done`)|
-|subject|String|제목|
-|contents|String|본문|
-|createdAt|DateTime|​생성시간|
 
 ## 요청 데이터
 ~~~json
